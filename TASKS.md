@@ -17,11 +17,11 @@
 
 ## Mock Productivity Data
 
-- [ ] Add user data.
-- [ ] Add project data.
-- [ ] Add coding session data.
-- [ ] Add heatmap data.
-- [ ] Add mocked AI summary data.
+- [x] Add user data.
+- [x] Add project data.
+- [x] Add coding session data.
+- [x] Add heatmap data.
+- [x] Add mocked AI summary data.
 
 ## Dashboard UI
 
