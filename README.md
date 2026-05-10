@@ -31,3 +31,42 @@ The first working demo should include:
 
 Build this slowly in small commits. Each commit should represent one clear step.
 
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Current Demo Features
+
+- Overview metrics for weekly coding time, streak, projects, and sessions.
+- GitHub-style coding heatmap.
+- Weekly goal progress bar.
+- Project time breakdown.
+- Recent session table.
+- Mock AI weekly summary.
+
+## Architecture
+
+```text
+app/
+  layout.tsx              Root metadata and layout
+  page.tsx                DevLog dashboard screen
+lib/
+  devlog-data.ts          Mock user, projects, sessions, heatmap, summary data
+```
+
+## Later Integrations
+
+- Add Fastify API.
+- Add PostgreSQL + Prisma schema.
+- Add Redis caching for stats.
+- Add VS Code extension session tracking.
+- Add Stripe billing and public profile pages.
