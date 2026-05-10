@@ -25,12 +25,12 @@
 
 ## Dashboard UI
 
-- [ ] Build overview cards.
-- [ ] Build coding heatmap.
-- [ ] Build weekly goal progress.
-- [ ] Build project time breakdown.
-- [ ] Build recent session list.
-- [ ] Build mocked AI weekly summary.
+- [x] Build overview cards.
+- [x] Build coding heatmap.
+- [x] Build weekly goal progress.
+- [x] Build project time breakdown.
+- [x] Build recent session list.
+- [x] Build mocked AI weekly summary.
 
 ## Polish
 
